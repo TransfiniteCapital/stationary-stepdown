@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this software in academic or applied statistical work, please cite both the software release and its companion working paper TC-WP-2026-01 using the metadata below."
+type: software
+title: "stationary-stepdown: Stationary-Bootstrap Romano-Wolf Stepdown Multiple Testing and Adaptive Generalization Bounds"
+version: "0.1.0"
+date-released: "2026-12-24"
+license:
+  - MIT
+  - Apache-2.0
+url: "https://transfinitecapital.com/research"
+repository-code: "https://github.com/TransfiniteCapital/stationary-stepdown"
+doi: "10.5281/zenodo.25636244"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25636244"
+    description: "Zenodo archival deposit for stationary-stepdown v0.1.0"
+  - type: doi
+    value: "10.5281/zenodo.25636243"
+    description: "Zenodo concept DOI for all versions of stationary-stepdown"
+authors:
+  - name: "Transfinite Capital Research"
+    email: "contact@transfinitecapital.com"
+    website: "https://transfinitecapital.com"
+keywords:
+  - multiple-testing
+  - stationary-bootstrap
+  - romano-wolf
+  - k-fwer
+  - false-discovery-proportion
+  - mutual-information-generalization
+  - time-series-statistics
+abstract: >-
+  A zero-dependency, zero-unsafe Rust library, JSON CLI binary, and verified Python
+  package implementing Politis-Romano Stationary Bootstrap, Circular Block Bootstrap,
+  Politis-White / Patton-Politis-White automatic block-length selection, scale-normalized
+  Bartlett HAC Studentized Romano-Wolf stepdown FWER, Lehmann-Romano k-FWER and coherent
+  FDP-StepM control for dependent time series, together with generic mutual-information
+  and sparse-holdout generalization bound calculators (evaluated under externally
+  justified tail and dependence parameters). Companion software to Transfinite Capital
+  Research Working Paper TC-WP-2026-01.
+references:
+  - type: report
+    title: "Familywise Error Control After Adaptive Strategy Search in Dependent, Conditionally Heteroskedastic Time Series"
+    authors:
+      - name: "Transfinite Capital Research"
+        email: "contact@transfinitecapital.com"
+        website: "https://transfinitecapital.com"
+    collection-title: "Transfinite Capital Research Working Paper Series"
+    number: "TC-WP-2026-01"
+    year: 2026
+    month: 12
+    doi: "10.5281/zenodo.25636227"
+    url: "https://transfinitecapital.com/papers/TC-WP-2026-01.pdf"
+    license: "CC-BY-4.0"

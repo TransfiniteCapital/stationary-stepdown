@@ -1,0 +1,68 @@
+{
+  "package": "stationary-stepdown",
+  "version": "0.1.0",
+  "generated_at_utc": "2026-12-25T05:02:31Z",
+  "binary_sha256": "75bf77f1e98325963b773308dacf1a4d0a4bf5360ca62ecf1b17d50b71450459",
+  "workload": {
+    "n_obs": 1000,
+    "n_hypotheses": 50,
+    "n_bootstrap": 2000,
+    "method": "stationary",
+    "block_len": 10.0,
+    "hac_lags": 6,
+    "alternative": "greater",
+    "studentize_bootstrap": true,
+    "seed": 20261224,
+    "alpha": 0.05,
+    "ar1_rho": 0.5,
+    "innovations": "student_t_df5_unit_variance"
+  },
+  "environment": {
+    "os": "Windows",
+    "architecture": "AMD64",
+    "logical_cpus": 20,
+    "python_version": "3.12.10",
+    "numpy_version": "2.5.4"
+  },
+  "timings_ms": {
+    "rust_compute_median_ms": 2989.868,
+    "rust_compute_runs_ms": [
+      2808.084,
+      2989.868,
+      2734.155,
+      3046.511,
+      3095.166
+    ],
+    "rust_cli_end_to_end_median_ms": 3340.998,
+    "rust_cli_end_to_end_runs_ms": [
+      3140.739,
+      3340.998,
+      3124.596,
+      3834.407,
+      3456.366
+    ],
+    "numpy_reference_median_ms": 99974.087,
+    "numpy_reference_runs_ms": [
+      102273.542,
+      88983.745,
+      99974.087
+    ],
+    "numpy_vectorized_pcg64_median_ms": 2469.185,
+    "numpy_vectorized_pcg64_runs_ms": [
+      2469.185,
+      1818.04,
+      2722.812
+    ]
+  },
+  "speedup": {
+    "rust_compute_vs_numpy_reference": 33.44,
+    "rust_compute_vs_numpy_vectorized_pcg64": 0.83,
+    "rust_cli_e2e_vs_numpy_reference": 29.92,
+    "rust_cli_e2e_vs_numpy_vectorized_pcg64": 0.74
+  },
+  "verification": {
+    "max_abs_diff_adjusted_p_values": 0.0,
+    "exact_rejection_match": true,
+    "n_rejected_at_alpha": 3
+  }
+}

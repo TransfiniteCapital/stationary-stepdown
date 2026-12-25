@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stationary-stepdown"
+version = "0.1.0"
+description = "Stationary-bootstrap Romano-Wolf stepdown multiple testing, k-FWER/FDP control, and information-theoretic adaptive generalization bounds for dependent time series."
+readme = "README.md"
+license = { text = "MIT OR Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Transfinite Capital Research", email = "contact@transfinitecapital.com" }
+]
+maintainers = [
+    { name = "Transfinite Capital Research", email = "contact@transfinitecapital.com" }
+]
+keywords = [
+    "statistics",
+    "bootstrap",
+    "multiple-testing",
+    "romano-wolf",
+    "time-series",
+    "fwer",
+    "generalization-bounds",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Rust",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "scipy>=1.10",
+]
+
+[project.urls]
+Homepage = "https://transfinitecapital.com"
+Repository = "https://github.com/TransfiniteCapital/stationary-stepdown"
+Issues = "https://github.com/TransfiniteCapital/stationary-stepdown/issues"
+Documentation = "https://transfinitecapital.com/research"
+
+[tool.setuptools]
+package-dir = { "" = "python" }
+
+[tool.setuptools.packages.find]
+where = ["python"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
